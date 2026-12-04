@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vietnamlight.com/sitemap.xml
