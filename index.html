@@ -764,6 +764,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   });
 
 })();</script>
+  <!-- Google tag (GTM-W6R82RW4) -->
+  <script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W6R82RW4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>VietnamLight.com — Thả Đèn Hoa Đăng, Gõ Mõ Tích Bình An &amp; Rút Quẻ 2027</title>
@@ -933,13 +940,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       <!-- 3 MAIN MODE TABS -->
       <nav class="grid grid-cols-3 gap-2 max-w-2xl mx-auto p-1.5 rounded-2xl glass-card">
-        <button id="tabLantern" onclick="switchMode('lantern')" class="py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold transition-all text-slate-200 hover:bg-slate-800/70">
+        <button id="tabLantern" onclick="switchMode('lantern')" class="py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-bold transition-all bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 shadow-md">
           🪷 Thả Đèn Hoa Đăng
         </button>
         <button id="tabMoyo" onclick="switchMode('moyo')" class="py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold transition-all text-slate-200 hover:bg-slate-800/70">
           🪵 Gõ Mõ Xả Stress
         </button>
-        <button id="tabFortune" onclick="switchMode('fortune')" class="py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-bold transition-all bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 shadow-md">
+        <button id="tabFortune" onclick="switchMode('fortune')" class="py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold transition-all text-slate-200 hover:bg-slate-800/70">
           🎋 Rút Quẻ 2027
         </button>
       </nav>
@@ -948,7 +955,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <!-- ======================================================================= -->
     <!-- MODE 1: THẢ ĐÈN HOA ĐĂNG ƯỚC NGUYỆN (FLOATING WISH LANTERNS)           -->
     <!-- ======================================================================= -->
-    <section id="panelLantern" class="max-w-2xl w-full mx-auto space-y-4 hidden">
+    <section id="panelLantern" class="max-w-2xl w-full mx-auto space-y-4">
       <div class="glass-card rounded-3xl p-5 sm:p-7 shadow-2xl space-y-5">
         <div class="text-center space-y-1.5">
           <span class="inline-block px-3 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-semibold uppercase tracking-wider">
@@ -1042,7 +1049,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <!-- ======================================================================= -->
     <!-- MODE 2: GÕ MÕ TÍCH BÌNH AN & XẢ STRESS (WOODEN FISH)                   -->
     <!-- ======================================================================= -->
-    <section id="panelMoyo" class="max-w-2xl w-full mx-auto space-y-4 hidden">
+    <section id="panelMoyo" class="hidden max-w-2xl w-full mx-auto space-y-4">
       <div class="glass-card rounded-3xl p-5 sm:p-7 shadow-2xl space-y-5 text-center">
         <div class="space-y-1">
           <span class="inline-block px-3 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[11px] font-semibold uppercase tracking-wider">
@@ -1056,10 +1063,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         <!-- Style Toggle: Tịnh Tâm vs Dân Văn Phòng -->
         <div class="inline-flex items-center gap-1 bg-slate-950/80 p-1 rounded-xl border border-slate-800">
-          <button id="moyoStyleZen" onclick="setMoyoStyle('zen')" class="px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition">
+          <button id="moyoStyleZen" onclick="setMoyoStyle('zen')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 transition">
             🪷 Chế độ Tịnh Tâm
           </button>
-          <button id="moyoStyleOffice" onclick="setMoyoStyle('office')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-slate-950 transition">
+          <button id="moyoStyleOffice" onclick="setMoyoStyle('office')" class="px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition">
             💼 Chế độ Dân Văn Phòng
           </button>
         </div>
@@ -1137,7 +1144,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <!-- ======================================================================= -->
     <!-- MODE 3: RÚT QUẺ BÌNH AN & THÔNG ĐIỆP 2027 (FORTUNE STICKS)              -->
     <!-- ======================================================================= -->
-    <section id="panelFortune" class="max-w-2xl w-full mx-auto space-y-4">
+    <section id="panelFortune" class="hidden max-w-2xl w-full mx-auto space-y-4">
       <div class="glass-card rounded-3xl p-5 sm:p-7 shadow-2xl space-y-5 text-center">
         <div class="space-y-1.5">
           <span class="inline-block px-3 py-0.5 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-300 text-[11px] font-semibold uppercase tracking-wider">
@@ -1323,9 +1330,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   </div>
 
   <!-- TOAST NOTIFICATION -->
-  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden bg-amber-400 text-slate-950 px-4 py-2.5 rounded-xl shadow-2xl font-bold text-xs">
-    ✨ Thông báo
-  </div>
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 bg-amber-400 text-slate-950 px-4 py-2.5 rounded-xl shadow-2xl font-bold text-xs hidden">✅ Đã tải file index.html! Anh hãy tải đè lên kho GitHub gocnhinanhsang.github.io nhé.</div>
 
   <script>
     // =========================================================================
